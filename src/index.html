@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgendaTurnos - Solicitud de Horas Médicas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>AgendaTurnos</h1>
+    <p>Portal de información y solicitud de horas médicas</p>
+    <span class="estado">Estado del servicio: Operativo</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Especialidades y horarios disponibles</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Especialidad</th>
+            <th>Días</th>
+            <th>Horario</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Medicina General</td>
+            <td>Lun - Vie</td>
+            <td>08:30 - 13:00 / 14:30 - 18:00</td>
+          </tr>
+          <tr>
+            <td>Pediatría</td>
+            <td>Lun - Mié - Vie</td>
+            <td>09:00 - 13:30</td>
+          </tr>
+          <tr>
+            <td>Kinesiología</td>
+            <td>Mar - Jue</td>
+            <td>09:00 - 13:00 / 14:30 - 18:00</td>
+          </tr>
+          <tr>
+            <td>Odontología</td>
+            <td>Lun - Vie</td>
+            <td>09:00 - 13:00 / 14:30 - 17:00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Solicitud de hora médica</h2>
+      <form onsubmit="return false;">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" type="text" placeholder="Ej. Ana Pérez">
+
+        <label for="rut">RUT</label>
+        <input id="rut" type="text" placeholder="Ej. 12.345.678-9">
+
+        <label for="telefono">Teléfono de contacto</label>
+        <input id="telefono" type="tel" placeholder="Ej. +56 9 1234 5678">
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" type="email" placeholder="Ej. ana.perez@correo.cl">
+
+        <label for="especialidad">Especialidad</label>
+        <select id="especialidad">
+          <option>Medicina General</option>
+          <option>Pediatría</option>
+          <option>Kinesiología</option>
+          <option>Odontología</option>
+        </select>
+
+        <label for="fecha-hora">Fecha y hora</label>
+        <input id="fecha-hora" type="datetime-local">
+
+        <button type="submit">Solicitar hora</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a href="verificacion.html">Ver estado de verificación del servicio</a>
+  </footer>
+</body>
+</html>
