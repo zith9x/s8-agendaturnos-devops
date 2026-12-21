@@ -17,3 +17,5 @@ docker compose ps
 ```bash
 docker compose down
 ```
+
+- Prueba de Pull Request para validar build y test.
